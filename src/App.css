@@ -1,0 +1,294 @@
+.app {
+  min-height: 100vh;
+  background: #0f1117;
+  color: #f5f5f5;
+}
+
+
+/* HEADER */
+
+.header {
+  height: 64px;
+  padding: 0 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #292d36;
+  background: #151821;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+
+/* BUTTONS */
+
+button {
+  border: none;
+  border-radius: 7px;
+
+  padding: 9px 15px;
+
+  background: #252a35;
+  color: white;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background: #323846;
+}
+
+
+/* MAIN */
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 30px;
+}
+
+
+/* SEARCH */
+
+.search-section {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.search-section h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.search-section p {
+  color: #9da3b0;
+  font-size: 17px;
+}
+
+
+.search-bar {
+  margin: 30px auto 0;
+
+  display: flex;
+
+  max-width: 600px;
+}
+
+.search-bar input {
+  flex: 1;
+
+  padding: 14px 16px;
+
+  border: 1px solid #303541;
+  border-radius: 8px 0 0 8px;
+
+  background: #1a1e27;
+  color: white;
+
+  font-size: 15px;
+
+  outline: none;
+}
+
+.search-bar button {
+  border-radius: 0 8px 8px 0;
+
+  padding: 0 22px;
+}
+
+
+/* VIEWERS */
+
+.viewer-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+}
+
+
+.viewer {
+  height: 420px;
+
+  border: 1px solid #292d36;
+  border-radius: 12px;
+
+  background: #151821;
+
+  overflow: hidden;
+}
+
+
+.viewer-header {
+  padding: 15px 20px;
+
+  border-bottom: 1px solid #292d36;
+}
+
+.viewer-header h2 {
+  margin: 0;
+
+  font-size: 16px;
+}
+
+
+.viewer-content {
+  height: calc(100% - 55px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #646b78;
+}
+
+
+/* MOLECULE INFORMATION */
+
+.molecule-info {
+  margin-top: 30px;
+
+  padding: 25px;
+
+  border: 1px solid #292d36;
+  border-radius: 12px;
+
+  background: #151821;
+}
+
+.molecule-info h2 {
+  margin-top: 0;
+}
+
+
+.info-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+
+.info-grid div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+
+.info-grid span {
+  color: #858c99;
+
+  font-size: 13px;
+}
+
+
+.info-grid strong {
+  font-size: 16px;
+}
+
+/* 2-D MOLECULE */
+
+.molecule-2d {
+  position: relative;
+
+  width: 260px;
+  height: 220px;
+}
+
+
+/* ATOMS */
+
+.atom {
+  position: absolute;
+
+  width: 45px;
+  height: 45px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 600;
+  font-size: 18px;
+
+  background: #252a35;
+
+  border: 2px solid #555d6d;
+
+.atom-o {
+  background: #5b2630;
+  border-color: #b64a59;
+}
+
+.atom-h {
+  background: #303541;
+  border-color: #687181;
+}
+  }
+
+
+
+/* OXYGEN */
+
+.atom-o {
+  left: 108px;
+  top: 80px;
+
+  background: #5b2630;
+  border-color: #b64a59;
+}
+
+.atom-h {
+  background: #303541;
+  border-color: #687181;
+}
+
+.atom-h:nth-of-type(2) {
+  left: 20px;
+  top: 80px;
+}
+
+.atom-h:nth-of-type(3) {
+  right: 20px;
+  top: 80px;
+}
+
+/* BONDS */
+
+.bond {
+  position: absolute;
+
+  height: 4px;
+
+  background: #c4c8d0;
+
+  top: 101px;
+}
+
+
+.bond-left {
+  left: 65px;
+  width: 45px;
+}
+
+
+.bond-right {
+  left: 153px;
+  width: 45px;
+}
